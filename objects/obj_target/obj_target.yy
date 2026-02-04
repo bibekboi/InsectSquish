@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_target",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_target",
   "overriddenProperties":[],
@@ -27,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_donut",
+    "path":"sprites/spr_donut/spr_donut.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

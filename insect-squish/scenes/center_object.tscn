@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://8qti2le622rc"]
+
+[ext_resource type="Texture2D" uid="uid://cmwlcd8trmhkq" path="res://sprites/spr_donut.png" id="1_18fpe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_18fpe"]
+radius = 572.28314
+
+[node name="center_object" type="Area2D" unique_id=1560458624]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=383236532]
+texture = ExtResource("1_18fpe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=363406341]
+position = Vector2(-35, 3)
+shape = SubResource("CircleShape2D_18fpe")

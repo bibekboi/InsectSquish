@@ -10,7 +10,7 @@ height = 214.0
 [node name="insect_base" type="Area2D" unique_id=2093316804]
 script = ExtResource("1_xrdq3")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=986323467]
+[node name="insect_sprite" type="Sprite2D" parent="." unique_id=986323467]
 texture = ExtResource("1_wkxsu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1139942986]

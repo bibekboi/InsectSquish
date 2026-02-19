@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dkyw5s6nxwe58"]
+
+[ext_resource type="Texture2D" uid="uid://dsdabhbsh8fae" path="res://sprites/spr_table.jpg" id="1_bkp1e"]
+
+[node name="background" type="Area2D" unique_id=2045742235]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1161619428]
+texture = ExtResource("1_bkp1e")

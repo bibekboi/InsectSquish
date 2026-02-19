@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://brnsnku8cpvx8"]
 
 [ext_resource type="PackedScene" uid="uid://8qti2le622rc" path="res://scenes/center_object.tscn" id="1_onqr8"]
+[ext_resource type="PackedScene" uid="uid://dkyw5s6nxwe58" path="res://scenes/background.tscn" id="1_ycayy"]
 [ext_resource type="PackedScene" uid="uid://crxvxq2erl5da" path="res://scenes/insect_base.tscn" id="2_ycayy"]
 
 [node name="GameScene" type="Node2D" unique_id=464806001]
 
+[node name="background" parent="." unique_id=2045742235 instance=ExtResource("1_ycayy")]
+position = Vector2(578, 286)
+scale = Vector2(0.8, 0.8)
+
 [node name="center_object" parent="." unique_id=1560458624 instance=ExtResource("1_onqr8")]
-position = Vector2(622, 244.99998)
+position = Vector2(594, 458.99997)
 scale = Vector2(0.1, 0.1)
 
 [node name="insect_base" parent="." unique_id=2093316804 instance=ExtResource("2_ycayy")]

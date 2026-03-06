@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bar70d5mh2wl4" path="res://sprites/spr_cockroach.png" id="1_wkxsu"]
 [ext_resource type="Script" uid="uid://emc7bpdabaqy" path="res://scripts/insect_base.gd" id="1_xrdq3"]
+[ext_resource type="Texture2D" uid="uid://btu8pm1geho1s" path="res://sprites/spr_squished_cockroach.png" id="3_xh76c"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wkxsu"]
 radius = 33.0
@@ -9,6 +10,8 @@ height = 214.0
 
 [node name="insect_base" type="Area2D" unique_id=2093316804]
 script = ExtResource("1_xrdq3")
+main_insect_sprite = ExtResource("1_wkxsu")
+squished_insect_sprite = ExtResource("3_xh76c")
 
 [node name="insect_sprite" type="Sprite2D" parent="." unique_id=986323467]
 texture = ExtResource("1_wkxsu")

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dx1ciihsqs6x8"]
+
+[ext_resource type="Script" uid="uid://dxlqt6qc65u3l" path="res://scripts/insect_spawner.gd" id="1_qrqsi"]
+[ext_resource type="PackedScene" uid="uid://crxvxq2erl5da" path="res://scenes/insect_base.tscn" id="2_eqpm0"]
+
+[node name="insect_spawner" type="Node2D" unique_id=1931791597]
+script = ExtResource("1_qrqsi")
+insect_scene = ExtResource("2_eqpm0")
